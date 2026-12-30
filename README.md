@@ -129,3 +129,12 @@ Permite profundizar en los resultados mediante:
 - Funcionalidad Drill-through para explorar información específica por producto.
 - Filtros para facilitar la exploración de los datos.
   
+### 📸 Visualización de los dashboards
+
+#### Dashboard 1: Overview Ejecutivo
+
+![Dashboard Ejecutivo RappiPlus](images/dashboard_overview.png)
+
+#### Dashboard 2: Detalle de Producto
+
+![Dashboard Detalle Producto RappiPlus](images/dashboard_detalle_producto.png)
